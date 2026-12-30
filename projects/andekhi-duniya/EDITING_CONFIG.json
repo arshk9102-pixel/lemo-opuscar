@@ -1,0 +1,27 @@
+{
+  "channel": "Andekhi Duniya",
+  "language": "Hindi",
+  "shorts": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": "60-75 seconds"
+  },
+  "documentary": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration": "8-12 minutes"
+  },
+  "editing": {
+    "voice_sync": true,
+    "duplicate_clip_check": true,
+    "subtitles": "Hindi Devanagari",
+    "music_ducking": true,
+    "cinematic_sound_design": true,
+    "motion_required": true
+  },
+  "visual_style": "Dark realistic cinematic documentary",
+  "publishing_without_permission": false,
+  "paid_services_without_permission": false
+}
