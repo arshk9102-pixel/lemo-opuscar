@@ -4,20 +4,20 @@
     "start": 0.0,
     "end": 5.0,
     "duration": 5.0,
-    "clip": "projects/andekhi-duniya/clips/scene_01.mp4"
+    "clip": "clips/scene_01.mp4"
   },
   {
     "scene": 2,
     "start": 5.0,
     "end": 10.0,
     "duration": 5.0,
-    "clip": "projects/andekhi-duniya/clips/scene_02.mp4"
+    "clip": "clips/scene_02.mp4"
   },
   {
     "scene": 3,
     "start": 10.0,
     "end": 15.0,
     "duration": 5.0,
-    "clip": "projects/andekhi-duniya/clips/scene_03.mp4"
+    "clip": "clips/scene_03.mp4"
   }
 ]

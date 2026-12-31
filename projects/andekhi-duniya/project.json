@@ -5,15 +5,15 @@
   "fps": 30,
   "scenes": [
     {
-      "clip": "projects/andekhi-duniya/clips/scene_01.mp4",
+      "clip": "clips/scene_01.mp4",
       "duration": 5
     },
     {
-      "clip": "projects/andekhi-duniya/clips/scene_02.mp4",
+      "clip": "clips/scene_02.mp4",
       "duration": 5
     },
     {
-      "clip": "projects/andekhi-duniya/clips/scene_03.mp4",
+      "clip": "clips/scene_03.mp4",
       "duration": 5
     }
   ]
